@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GHL Class 1 শেখার গাইড</title>
+<meta name="claude:search" content="A Bangla study guide for a beginner GoHighLevel course covering 21 core features, from funnels and websites to automation, payments and dashboards. Readers follow a metro-map overview, read each day's notes, try practice tasks, answer self-check questions and tick off what they have learned. Includes a glossary and an agency services section. Also known as a course notes page or learning roadmap.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#10141a,#e8ecf1);--mute:light-dark(#525a66,#a3acb8);
+--soft:light-dark(#f3f4f6,#171c24);--rule:light-dark(#d9dde3,#2a313c);
+--p1:#e6261f;--p2:#0a5cff;--p3:#ffb400;--p4:#00a05a;
+--p1t:light-dark(#fdecea,#2a1414);--p2t:light-dark(#e8f0ff,#101b33);--p3t:light-dark(#fff6dc,#2a2210);--p4t:light-dark(#e3f6ec,#0f241a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,"Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.read{max-width:820px}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:clamp(22px,2.6vw,28px)}
+h4{font-size:17px;margin:22px 0 6px}
+p{margin:10px 0}
+ul{margin:6px 0;padding-left:22px}
+li{margin:4px 0}
+a{color:inherit}
+code{font:15px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft);padding:2px 7px;border-radius:6px;overflow-wrap:anywhere}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+.scroll{overflow-x:auto}
+/* hero */
+.hero{border-top:10px solid var(--ink)}
+.hero .sub{font-size:clamp(18px,2.2vw,22px);max-width:760px;margin-top:14px}
+.prog{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}
+.track{flex:1 1 220px;max-width:420px;height:12px;background:var(--soft);border-radius:99px;overflow:hidden}
+#bar{height:100%;width:0;background:var(--ink);transition:width .3s}
+@media (prefers-reduced-motion:reduce){#bar{transition:none}}
+/* metro */
+.metro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 24px;margin-top:34px}
+.line h2{font-size:18px;margin-bottom:10px}
+.line h2 span{display:inline-block;padding:2px 10px;border-radius:6px;color:#fff;background:var(--f)}
+.line.p3 h2 span{color:#10141a}
+.stops{position:relative;display:flex;flex-wrap:wrap;gap:6px 0;padding-left:4px}
+.st{position:relative;display:flex;align-items:center;gap:10px;width:100%;text-decoration:none;min-height:44px;padding-left:34px}
+.st::before{content:"";position:absolute;left:12px;top:0;bottom:0;width:8px;background:var(--c)}
+.st:first-child::before{top:50%}.st:last-child::before{bottom:50%}
+.st::after{content:"";box-sizing:border-box;position:absolute;left:4px;top:50%;width:24px;height:24px;margin-top:-12px;border-radius:50%;background:var(--bg);border:5px solid var(--c)}
+.st.on::after{background:var(--c)}
+.st b{font-size:14px;color:var(--mute);width:48px;flex:none}
+.st span{font-weight:600}
+.st:hover span,.st:focus-visible span{text-decoration:underline}
+.st:focus-visible{outline:3px solid var(--c);outline-offset:2px;border-radius:6px}
+/* nav */
+nav.toc{position:static;background:var(--bg);border-block:1px solid var(--rule)}
+@media (min-width:900px){nav.toc{position:sticky;top:0;z-index:5}}
+nav.toc .row{display:flex;gap:6px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav.toc a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:99px;background:var(--soft)}
+nav.toc a:focus-visible{outline:3px solid var(--ink)}
+/* story */
+.story{background:var(--soft)}
+.steps{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0;padding:0;list-style:none}
+.steps li{flex:1 1 170px;margin:0;background:var(--bg);border-radius:12px;padding:14px 16px}
+.steps li b{display:block;font-size:15px;color:var(--mute);font-weight:600}
+.steps li strong{font-size:18px}
+/* phase band */
+.phase{background:var(--f);color:#fff}
+.phase.p3{color:#10141a}
+.phase p{max-width:760px;font-size:18px}
+/* --f: darker fill where white text sits on the line colour (WCAG AA) */
+.p1{--c:var(--p1);--f:#c41d17;--t:var(--p1t)}.p2{--c:var(--p2);--f:#0a5cff;--t:var(--p2t)}.p3{--c:var(--p3);--f:#ffb400;--t:var(--p3t)}.p4{--c:var(--p4);--f:#007a45;--t:var(--p4t)}
+/* day */
+.day{padding-block:34px;border-bottom:1px solid var(--rule)}
+.day:last-child{border-bottom:0}
+.day header{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.num{font-size:clamp(52px,7vw,84px);font-weight:800;line-height:.9;color:var(--c);min-width:1.1em}
+.p3 .num{color:light-dark(#b37e00,#ffb400)}
+.time{font-size:14px;color:var(--mute);margin:0 0 4px}
+.lead{font-size:18px}
+.path{margin-top:12px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0;padding:0;list-style:none}
+.flow li{margin:0;background:var(--t);padding:8px 12px;border-radius:10px;font-weight:600;font-size:15px}
+.flow li+li::before{content:"→";margin-right:8px;color:var(--mute);font-weight:400}
+.box{background:var(--t);border-radius:12px;padding:14px 18px;margin-top:16px}
+.box.do{background:var(--soft)}
+.box b:first-child{display:block;margin-bottom:2px}
+details{margin-top:14px;background:var(--soft);border-radius:12px;padding:0 18px}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+summary:focus-visible{outline:3px solid var(--ink);border-radius:6px}
+details[open]{padding-bottom:12px}
+.done{display:inline-flex;align-items:center;gap:10px;margin-top:16px;font-weight:600;cursor:pointer;min-height:44px}
+.done input{width:24px;height:24px;accent-color:var(--c);margin:0}
+.done input:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+/* money */
+.bars{margin:18px 0}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px;align-items:center;margin:10px 0}
+.bar .rail{position:relative;height:30px;background:var(--bg);border-radius:8px}
+.bar .fill{position:absolute;top:0;bottom:0;background:var(--ink);border-radius:8px;color:var(--bg);font-weight:800;font-size:14px;display:flex;align-items:center;padding:0 10px;white-space:nowrap}
+@media (max-width:600px){.bar{grid-template-columns:1fr;gap:4px}}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;margin-top:16px}
+.card{background:var(--bg);border-radius:14px;padding:16px 18px}
+.card h3{font-size:19px;margin-bottom:4px}
+/* glossary */
+table{border-collapse:collapse;width:100%;margin-top:14px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+th{font-size:15px;color:var(--mute)}
+td:first-child{font-weight:700;white-space:nowrap}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+footer{border-top:10px solid var(--ink)}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<section class="band hero">
+<div class="wrap">
+<p class="mute small">GoHighLevel Bangla MasterClass 1 · Beginner Basics A to Z · ১ ঘণ্টা ৫১ মিনিট · ২১ দিনের series</p>
+<h1>GoHighLevel মানে: lead আনা, ধরা, follow-up আর টাকা নেওয়া, সব এক জায়গায়</h1>
+<p class="sub">Video-তে instructor একটা ফলের দোকানের গল্প দিয়ে GHL-এর ২১টা core feature দেখিয়েছেন। নিচের map-এ প্রতিটা station একটা দিন। ক্রম ধরে পড়ুন, প্রতিটা দিনের কাজ নিজে করে দেখুন, শেষে টিক দিন।</p>
+<div class="prog"><div class="track" aria-hidden="true"><div id="bar"></div></div><span><b id="prog">0/21</b> দিন শেখা হয়েছে</span></div>
+
+<div class="metro">
+<div class="line p1"><h2><span>Phase 1 · Lead ধরার জায়গা</span></h2><div class="stops">
+<a class="st" data-d="1" href="#d1"><b>Day 1</b><span>Funnel বনাম Website</span></a>
+<a class="st" data-d="2" href="#d2"><b>Day 2</b><span>Website ও WordPress</span></a>
+<a class="st" data-d="3" href="#d3"><b>Day 3</b><span>Blog, SEO, Google Profile</span></a>
+<a class="st" data-d="4" href="#d4"><b>Day 4</b><span>Webinar Funnel</span></a>
+<a class="st" data-d="5" href="#d5"><b>Day 5</b><span>Store</span></a>
+<a class="st" data-d="6" href="#d6"><b>Day 6</b><span>Forms</span></a>
+<a class="st" data-d="7" href="#d7"><b>Day 7</b><span>Surveys</span></a>
+</div></div>
+<div class="line p2"><h2><span>Phase 2 · মানুষ আনা (Traffic)</span></h2><div class="stops">
+<a class="st" data-d="8" href="#d8"><b>Day 8</b><span>Ads Manager</span></a>
+<a class="st" data-d="9" href="#d9"><b>Day 9</b><span>Social Planner</span></a>
+<a class="st" data-d="10" href="#d10"><b>Day 10</b><span>Affiliate Manager</span></a>
+</div></div>
+<div class="line p3"><h2><span>Phase 3 · Lead সামলানো</span></h2><div class="stops">
+<a class="st" data-d="11" href="#d11"><b>Day 11</b><span>Conversations</span></a>
+<a class="st" data-d="12" href="#d12"><b>Day 12</b><span>Contacts ও Smart List</span></a>
+<a class="st" data-d="13" href="#d13"><b>Day 13</b><span>Pipeline</span></a>
+<a class="st" data-d="14" href="#d14"><b>Day 14</b><span>Automation</span></a>
+<a class="st" data-d="15" href="#d15"><b>Day 15</b><span>Email Campaign</span></a>
+<a class="st" data-d="16" href="#d16"><b>Day 16</b><span>Snippets</span></a>
+</div></div>
+<div class="line p4"><h2><span>Phase 4 · Booking, টাকা, Course</span></h2><div class="stops">
+<a class="st" data-d="17" href="#d17"><b>Day 17</b><span>Calendar</span></a>
+<a class="st" data-d="18" href="#d18"><b>Day 18</b><span>Payment ও Product</span></a>
+<a class="st" data-d="19" href="#d19"><b>Day 19</b><span>Invoice ও Contract</span></a>
+<a class="st" data-d="20" href="#d20"><b>Day 20</b><span>Course ও Membership</span></a>
+<a class="st" data-d="21" href="#d21"><b>Day 21</b><span>Report ও Dashboard</span></a>
+</div></div>
+</div>
+<p class="mute small">Instructor নিজে Phase 1, 2, 3 নাম দিয়েছেন। Day 17–21-কে "Phase 4" নামটা আমি দিয়েছি, যাতে মনে রাখা সহজ হয়।</p>
+</div>
+</section>
+
+<nav class="toc" aria-label="Sections"><div class="row scroll">
+<a href="#story">ফলের দোকানের গল্প</a><a href="#phase1">Phase 1</a><a href="#phase2">Phase 2</a><a href="#phase3">Phase 3</a><a href="#phase4">Phase 4</a><a href="#agency">Agency-তে টাকা</a><a href="#plan">শেখার plan</a><a href="#gloss">শব্দকোষ</a><a href="#next">Video-র বাইরে</a>
+</div></nav>
+
+<section class="band story" id="story">
+<div class="wrap read">
+<h2>পুরো GHL এক গল্পে</h2>
+<p>Instructor পুরো series একটা ফলের দোকান দিয়ে বুঝিয়েছেন। এই গল্পটা মাথায় রাখলে প্রতিটা feature কেন আছে, সেটা নিজেই বুঝে যাবেন।</p>
+<ul class="steps">
+<li><b>দোকানের signboard</b><strong>Website</strong></li>
+<li><b>নতুন আমের offer-এর poster</b><strong>Funnel</strong></li>
+<li><b>মাইকে প্রচার</b><strong>Facebook ad</strong></li>
+<li><b>মানুষ নাম লেখায়</b><strong>Form → CRM</strong></li>
+<li><b>ফোন করে খোঁজ নেওয়া</b><strong>Follow-up automation</strong></li>
+<li><b>টাকা নেওয়া, রসিদ দেওয়া</b><strong>Payment, Invoice</strong></li>
+<li><b>অভিজ্ঞতা শেখানো</b><strong>Course</strong></li>
+</ul>
+<p>GHL-এর আসল শক্তি হলো, এগুলোর জন্য আলাদা আলাদা software (Zapier, Typeform, Calendly, Shopify, Kajabi…) কিনতে হয় না। সব এক জায়গায় জোড়া থাকে, আর প্রতিটা lead-এর পুরো ইতিহাস এক contact-এ দেখা যায়।</p>
+</div>
+</section>
+
+<!-- PHASE 1 -->
+<section class="band phase p1" id="phase1"><div class="wrap">
+<h2>Phase 1 · Lead ধরার জায়গা বানানো (Front-end)</h2>
+<p>মানুষ আপনার business-এর যা দেখে: funnel, website, blog, store, form, survey। এখান থেকেই lead ঢোকে।</p>
+</div></section>
+
+<div class="band p1" style="padding-block:0"><div class="wrap read">
+
+<article class="day" id="d1">
+<header><span class="num">1</span><div><p class="time">00:00–10:02</p><h3>Funnel বনাম Website</h3></div></header>
+<p class="lead"><b>Website</b> হলো দোকানের signboard: সব ফলের ছবি, business-এর তথ্য, অনেক page। মানুষ সেখানে ঘুরে বেড়ায়। <b>Funnel</b> হলো দোকানের সামনে একটা poster, যেখানে শুধু একটাই offer লেখা। Funnel-এ মানুষ একটাই কাজ করে, যেটা আপনি করাতে চান।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Sites → Funnels</code></p>
+<h4>Funnel কীভাবে কাজ করে</h4>
+<ul class="flow"><li>Ad</li><li>Landing page</li><li>Form fill-up</li><li>CRM-এ automatically ঢুকল</li><li>দ্রুত reply / follow-up</li></ul>
+<h4>মূল কথা</h4>
+<ul>
+<li>Ad থেকে আসা lead যে page-এ "land" করে, সেটা <b>landing page</b>। এগুলো সাধারণত simple হয়। মানুষ <b>A/B testing</b> করে দেখে, কোন design বা কোন <b>CTA</b> (button-এর লেখা) বেশি কাজ করে।</li>
+<li>Funnel-এর ভেতরে কয়েকটা <b>step</b> (page) থাকে। ধরন অনুযায়ী step আলাদা: sales funnel, call booking funnel, webinar funnel।</li>
+<li><b>Call booking funnel:</b> landing page → calendar-এ call book করা → thank you page।</li>
+<li>মূল কৌশল: <b>lead magnet</b> (free কিছু) দিয়ে মানুষকে ধরা, পরে আসল offer বিক্রি করা।</li>
+<li>Builder খুব simple: plus icon-এ সব element, section ধরে background color ইত্যাদি বদলানো। WordPress-এ অভ্যস্তদের কাছে option কম মনে হয়।</li>
+<li>বেশি সুন্দর design চাইলে <b>custom CSS</b>: প্রতিটা element-এর একটা ID (CSS selector) আছে, সেটা ধরে নিজের font, style বসানো যায়।</li>
+<li><b>Funnel AI</b> prompt দিয়ে কাজ করে না। আপনার niche অনুযায়ী GHL-এর template ধরিয়ে দেয়। Automotive, fashion, health &amp; wellness-এর মতো pre-built template-ও আছে। Health &amp; wellness-এ booking বেশি, তাই funnel খুব কাজে লাগে।</li>
+<li>আগে: ad দেখে কেউ Messenger-এ message দিত, কোনো track থাকত না। এখন: landing page-এ সব তথ্য + urgency ("প্রথম ২৫ জন") → form → সোজা CRM-এ।</li>
+<li>Lead আসার সাথে সাথে reply দিলে <b>conversion rate</b> অনেক বাড়ে। এটা automation দিয়ে করা হয় (Day 14)।</li>
+<li>Figma বা অন্য কোনো builder-এ কাজের অভিজ্ঞতা থাকলে ১-২ দিনেই builder শেখা যায়।</li>
+</ul>
+<div class="box"><b>Agency-তে কাজে লাগাবেন যেভাবে</b>সবচেয়ে বেশি funnel লাগে appointment-নির্ভর business-এর: salon, coaching, diagnostic clinic, online coach, consultant, local service। বিদেশের এমন অনেক business এখনো WhatsApp, Facebook বা ফোনে কাজ সারে। শুধু ভালো landing page design আর funnel-এর step সাজিয়ে দিলেই international market-এ <b>$150–300</b>-এর project পাওয়া যায়। Instructor-এর মতে, অনেক সময় design (front-end) automation-এর চেয়েও বেশি value পায়।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>GHL trial নিতে card লাগে। তাই instructor-এর পরামর্শ: <b>systeme.io</b>-তে free account খুলে practice করুন, ওটার builder GHL-এর মতোই। একটা landing page বানান: headline, ছবি, form, একটা CTA button। Trial থাকলে <code>Sites → Funnels</code>-এ একটা template খুলে গুনে দেখুন কয়টা step আছে।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> একটা salon ঈদের offer দিতে চায়। Website-এ দেবেন, না funnel বানাবেন? কেন?</p><p><b>উত্তর:</b> Funnel। একটাই offer, একটাই কাজ (booking), মনোযোগ নষ্ট হয় না। Website থাকবে long-term trust-এর জন্য।</p></details>
+<label class="done"><input type="checkbox" id="done-1"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d2">
+<header><span class="num">2</span><div><p class="time">10:03–16:56</p><h3>Website ও WordPress</h3></div></header>
+<p class="lead">Funnel দিয়ে lead এল, offer কিনল। কিন্তু সে যদি আপনার business আরও জানতে চায়, আপনি কতটা serious সেটা বুঝতে চায়, তাহলে কোথায় যাবে? <b>Website</b>-এ। Funnel = অল্প সময়ে lead আনা। Website = long-term trust আর বারবার ফিরে আসা customer।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Sites → Websites</code> · WordPress আলাদা option হিসেবে আছে</p>
+<h4>মূল কথা</h4>
+<ul>
+<li>একই জায়গা থেকে funnel আর website দুটোই বানানো যায়, lead-ও সেখানেই manage হয়। আলাদা tool লাগে না।</li>
+<li>Blank থেকে বা template থেকে শুরু করা যায়। Instructor-এর কৌশল: একই niche-এর ৩-৪টা template থেকে ভালো section নিয়ে নিজের মতো personal touch দিয়ে নতুন website দাঁড় করানো।</li>
+<li>Builder funnel-এর মতোই। পার্থক্য: funnel-এ থাকে <b>steps</b>, website-এ থাকে <b>pages</b>।</li>
+<li>Settings-এ domain যোগ করা, tracking code, favicon। Stats দেখা যায়। ১-২টা product থাকলে website-এই যোগ করা যায় (বেশি হলে Store, Day 5)।</li>
+<li>একটা section-কে template হিসেবে save করে অন্য website-এ বসানো যায়। Google font বা নিজের font upload করা যায়।</li>
+<li><b>WordPress কেন আছে?</b> GHL-এর builder দিয়ে মোটামুটি ভালো website হয়। কিন্তু খুব complex design (Elementor, Divi) বা advanced SEO plugin (Yoast) চাইলে WordPress লাগে। GHL নিজেই WordPress host করে।</li>
+<li>লাভ: আলাদা hosting লাগে না, দুই software জোড়া দিতে Zapier/Make লাগে না। WordPress-এর form-এ কেউ নাম দিলে সেটা সোজা GHL-এর contact list-এ চলে আসে।</li>
+<li>Agency অনেক client-এর WordPress site এক জায়গা থেকে চালাতে পারে। <b>LeadConnector plugin</b> দিয়ে GHL আর WordPress জোড়া দেওয়া যায়।</li>
+</ul>
+<div class="box"><b>Agency-তে কাজে লাগাবেন যেভাবে</b>Website সবচেয়ে বেশি লাগে consultant, coach আর agency-র (credibility), gym, salon, restaurant-এর (Google-এ দেখা যাওয়া), আর e-commerce-এর (product দেখানো)। অনেক business-এর website নেই, বা আছে কিন্তু slow, পুরোনো, mobile-friendly না, পেছনে কোনো system নেই। তাদের CMS (website) + CRM জোড়া দিয়ে complete system বানিয়ে দিলে <b>$500–800</b>-এর project করা যায়।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>একটা local business বেছে নিন (যেমন একটা gym)। তিনটা template থেকে একটা করে section নিয়ে ৩ page-এর website বানান: Home, About, Contact (form সহ)।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> Client বলছে "আমাদের WordPress site আছে, ফেলতে চাই না।" তবু GHL কেন কাজে লাগবে?</p><p><b>উত্তর:</b> WordPress-এর form-এর lead সোজা GHL-এর CRM-এ আনা যায়। Follow-up, pipeline, automation GHL-এ চলবে, Zapier লাগবে না।</p></details>
+<label class="done"><input type="checkbox" id="done-2"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d3">
+<header><span class="num">3</span><div><p class="time">16:57–20:36</p><h3>Blog, SEO, AEO আর Google Business Profile</h3></div></header>
+<p class="lead">দোকান আর signboard হলো। এখন দরকার <b>visibility</b>, মানে মানুষ যেন খুঁজে পায়। প্রতিদিন আমের পুষ্টিগুণ, নতুন জাত নিয়ে blog লিখলে website Google-এ ভালো rank করে।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Sites → Blogs</code> · প্রতিটা page-এর settings-এ SEO</p>
+<h4>মূল কথা</h4>
+<ul>
+<li>GHL মূলত <b>local service business</b>-দের জন্য বানানো। তাই local visibility-র tool বেশি।</li>
+<li>Blog site আপনার website-এর একই domain-এ থাকে। আগে site setup করতে হয়, তারপর WordPress-এর মতোই blog লেখা আর সাজানো যায়।</li>
+<li>প্রতিটা page-এ <b>SEO</b> আর <b>AEO</b>-র option আছে। AEO = Answer Engine Optimization, মানে AI search (ChatGPT-জাতীয়) যেন আপনার page খুঁজে পায়। এটা নতুন বিষয়।</li>
+<li>যা যা সেট করা যায়: title, description, keywords, images, author, links ও tags, custom meta tags, <b>schema markup</b>। SEO expert হলে আরও ভালো ফল আনা যায়।</li>
+<li><b>Google Business Profile (GBP):</b> USA-র business-দের জন্য খুব জরুরি। Google account connect করলে profile আর সব review (ভালো, খারাপ) GHL-এ চলে আসে। Reputation management-এর জন্য AI-ও আছে।</li>
+<li>Local SEO-ও এখান থেকে হয়: ছবি সহ GBP-তে যা যা দেওয়া দরকার।</li>
+</ul>
+<div class="box"><b>সারকথা</b>Blog + on-page/off-page SEO + local SEO (GBP) মিলে business-এর visibility বাড়ে, আর পুরোটা GHL থেকেই করা যায়।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>Day 2-এর website-এর Home page-এর জন্য একটা SEO title (৬০ অক্ষরের মধ্যে) আর description (১৫০ অক্ষরের মধ্যে) লিখুন। Business-এর বিষয়ে একটা ছোট blog post লিখুন।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> SEO আর AEO-র পার্থক্য কী?</p><p><b>উত্তর:</b> SEO হলো Google-এর search result-এ আসা। AEO হলো AI answer engine যেন তাদের উত্তরে আপনার তথ্য দেখায়।</p></details>
+<label class="done"><input type="checkbox" id="done-3"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d4">
+<header><span class="num">4</span><div><p class="time">20:37–26:31</p><h3>Webinar Funnel</h3></div></header>
+<p class="lead">আপনি বড় খুচরা ব্যবসায়ী। ছোট ব্যবসায়ীদের প্রতি সপ্তাহে একটা meeting-এ idea দেবেন, এতে আপনার lead আর বিক্রি বাড়বে। একজন অনেক মানুষের সাথে একসাথে কথা বলা, এটাই <b>webinar</b>।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> Webinar funnel · তৈরি automation: <code>Automation → Create Workflow → Select from Template → Webinar Registration Confirmation</code></p>
+<h4>দুই ধরনের webinar</h4>
+<ul>
+<li><b>On-demand:</b> আগে থেকে record করা video। মানুষ যখন খুশি দেখে, দিনের পর দিন lead আসতে থাকে।</li>
+<li><b>Live:</b> Zoom বা Google Meet-এ সরাসরি। একজন ১০০ বা ১০০০ জনের সাথে কথা বলে।</li>
+</ul>
+<h4>তিনটা step</h4>
+<ul class="flow"><li>Registration form</li><li>Thank you page</li><li>Video page (on-demand) অথবা Zoom/Meet link (live)</li></ul>
+<h4>মূল কথা</h4>
+<ul>
+<li>পেছনের automation আগে থেকেই বানানো থাকে। আপনি শুধু page-গুলো নিজের মতো design করবেন।</li>
+<li>"Webinar Registration Confirmation" recipe-তে যা থাকে: registration form submitted, trigger link clicked, contact-কে tag দেওয়া, event সেট করা, reminder পাঠানো।</li>
+<li><b>On-demand setup:</b> webinar-এর নাম, registration form বাছাই, pre-recorded video, একটা template।</li>
+<li><b>Live setup:</b> webinar details, time zone, registration form, Meet/Zoom link, template। <b>Enable recurring webinar</b> দিলে প্রতি সপ্তাহে বা মাসে নিজে থেকে চলে।</li>
+</ul>
+<div class="box"><b>Instructor-এর শেখার টিপ (খুব কাজের)</b>English দুর্বল হলেও চলবে। GHL-এর <b>support portal</b> (<a href="https://help.gohighlevel.com" rel="noopener">help.gohighlevel.com</a>)-এ যেকোনো topic লিখে খুঁজুন, যেমন "webinar funnels"। সেখানে login থেকে শুরু করে প্রতিটা step গুছিয়ে লেখা আছে: tracking script, pixel code, SEO metadata, two-step order form। পড়ে নিজের ভাষায় খাতায় লিখুন। এভাবেই আপনার নিজের note তৈরি হবে।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>Support portal-এ "on-demand webinar" খুঁজে step-গুলো বাংলায় খাতায় লিখুন। তারপর trial-এ একটা on-demand webinar বানান, যেকোনো ছোট video দিয়ে।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> একজন coach প্রতি মাসের প্রথম শনিবার live class নেন। কোন setting লাগবে?</p><p><b>উত্তর:</b> Live webinar, সঠিক time zone, Zoom/Meet link, আর "Enable recurring webinar" (মাসিক)।</p></details>
+<label class="done"><input type="checkbox" id="done-4"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d5">
+<header><span class="num">5</span><div><p class="time">26:32–30:15</p><h3>Store (ছোট online দোকান)</h3></div></header>
+<p class="lead">Website-এ কিছু product বিক্রি করতে চান: product list, প্রতিটার আলাদা page, cart, checkout, order confirmation। Product কম হলে GHL-এর store-ই যথেষ্ট।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> Website-এর ভেতরে store section · <code>Manage Products → Payments → Products</code></p>
+<h4>কখন GHL store, কখন অন্য platform</h4>
+<ul>
+<li><b>৩০–৫০টার কম product:</b> GHL store।</li>
+<li><b>১৫০, ২০০, ৩০০+ product:</b> Shopify বা WooCommerce, যেগুলো পুরোদস্তুর e-commerce-এর জন্যই বানানো।</li>
+</ul>
+<h4>Store-এর page-গুলো</h4>
+<ul class="flow"><li>Shop (product list)</li><li>Product details</li><li>Cart</li><li>Checkout</li><li>Thank you</li></ul>
+<h4>Product বানাতে যা যা দেবেন</h4>
+<ul>
+<li>Title, আর product-টা online store-এ দেখাবে কিনা।</li>
+<li><b>Collection</b> (কোন product কোন category-তে), ছবি, price।</li>
+<li><b>Variant:</b> size, color দিলে GHL নিজেই combination বানায় (যেমন small size × ৩টা color = ৩টা variant), প্রতিটার দাম আলাদা দেওয়া যায়।</li>
+<li><b>Inventory track</b> করা, আর stock শেষ হলেও বিক্রি চলবে কিনা।</li>
+<li>Search engine listing (SEO)।</li>
+<li>Shop element Home page-এও বসানো যায়। Custom CSS দিয়ে design আরও ভালো করা যায়।</li>
+</ul>
+<div class="box"><b>সারকথা</b>GHL মূলত CRM। কিন্তু basic থেকে medium কাজের জন্য যেন অন্য platform-এ যেতে না হয়, তাই store-ও দেয়। আলাদা টাকা দিয়ে Shopify লাগে না।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>একটা T-shirt product বানান: ২টা size × ৩টা color। দেখুন কয়টা variant তৈরি হয়, প্রতিটার দাম দিন।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> একজন client-এর ৪০০ product। GHL store suggest করবেন?</p><p><b>উত্তর:</b> না। Shopify বা WooCommerce। তবে lead আর follow-up-এর জন্য GHL-এর CRM পাশে রাখা যায়।</p></details>
+<label class="done"><input type="checkbox" id="done-5"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d6">
+<header><span class="num">6</span><div><p class="time">30:16–34:49</p><h3>Forms</h3></div></header>
+<p class="lead">Front-end বানালেন, এখন lead ঢোকার জন্য একটা <b>দরজা</b> লাগবে। দরজা হতে পারে একটা form (opt-in), একটা calendar (booking), বা একটা order form (কেনা)। Form হলো সবচেয়ে সাধারণ দরজা।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Sites → Forms</code></p>
+<h4>মূল কথা</h4>
+<ul>
+<li>Builder আছে, অনেক সুন্দর template আছে, চাইলে scratch থেকে শুরু।</li>
+<li>প্রতিটা form-এর <b>analytics</b>: total views, কতজন পূরণ করল।</li>
+<li>Scratch থেকে শুরু করলে default field: First Name, Last Name, Phone, Email। যেকোনোটা <b>required</b> বা <b>optional</b> করা যায়।</li>
+<li><b>Consent</b> (অনুমতি) checkbox: USA-তে SMS পাঠানোর নিয়ম <b>A2P</b>-তে এটা কাজে লাগে।</li>
+<li>Settings: submit-এর পর কী দেখাবে (preview সহ), <b>Facebook Pixel ID</b> বসানো।</li>
+<li>Submissions-এর পুরো history দেখা যায়।</li>
+<li><b>Embed:</b> form-টা WordPress, Webflow, Wix-এর website-এ বসানো যায়। Lead তবু GHL-এ আসে।</li>
+<li><b>Custom field-এর ধরন:</b> single-line, multi-line (বড় paragraph), single dropdown (একটা বাছাই), multiple dropdown (কয়েকটা), checkbox, radio, HTML, image, file upload, monetary।</li>
+<li><b>Logic/calculation:</b> উত্তর অনুযায়ী হিসাব (এই number হলে এটা)।</li>
+<li><b>Payment element</b> টেনে আনলে form থেকেই card দিয়ে টাকা নেওয়া যায়, product-ও যোগ করা যায়।</li>
+</ul>
+<div class="box do"><b>নিজে করে দেখুন</b>একটা "Free consultation" form বানান: নাম, phone, email (required), "কোন service চান" (single dropdown), "বাজেট" (radio), consent checkbox। তারপর Day 2-এর website-এ embed করুন।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> Client-এর website Wix-এ। তবু lead GHL-এ আনবেন কীভাবে?</p><p><b>উত্তর:</b> GHL-এ form বানিয়ে embed code Wix-এ বসাবেন।</p></details>
+<label class="done"><input type="checkbox" id="done-6"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d7">
+<header><span class="num">7</span><div><p class="time">34:50–37:51</p><h3>Surveys (quiz আর lead ভাগ করা)</h3></div></header>
+<p class="lead">Survey হলো form-এর advanced রূপ। Quiz বানিয়ে উত্তর অনুযায়ী lead-কে ভাগ করা যায়: "এই উত্তর দিলে এই ধরনের lead"। Typeform বা ScoreApp যা করে, সেটাই GHL-এ।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Sites → Surveys</code></p>
+<h4>মূল কথা</h4>
+<ul>
+<li>Builder হুবহু form-এর মতো। Pre-built template আছে, scratch থেকেও শুরু করা যায়।</li>
+<li><b>Desktop আর phone version আলাদা edit</b> করতে হয়। Margin, padding সাবধানে ঠিক করবেন।</li>
+<li>Survey-তে custom question বেশি, তাই <b>custom field</b> বেশি লাগে।</li>
+<li>Logic আর condition দেওয়া যায়, automation দিয়ে quiz-এর result বের করা যায়।</li>
+<li>Form-এর মতো analyze আর submission দেখা যায়। সাধারণত funnel বা website-এর ভেতরে বসে।</li>
+</ul>
+<h4>Instructor-এর real example</h4>
+<ul class="flow"><li>Meta lead form-এর data</li><li>প্রতিটা উত্তর → field update</li><li>উত্তর অনুযায়ী value (mark)</li><li>Automation দিয়ে total mark</li><li>Lead-এর category</li></ul>
+<p>এতে Typeform বা ScoreApp-এ আলাদা টাকা দিতে হয়নি।</p>
+<div class="box do"><b>নিজে করে দেখুন</b>৩ প্রশ্নের একটা quiz বানান: "আপনার business-এর online অবস্থা কেমন?" প্রতিটা উত্তরে ০–২ point ভাবুন। কত point হলে "hot lead", সেটা কাগজে লিখুন।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> Form আর survey-র মূল পার্থক্য?</p><p><b>উত্তর:</b> Survey-তে বেশি logic আর condition দেওয়া যায়, quiz-এর মতো scoring আর lead ভাগ করা যায়।</p></details>
+<label class="done"><input type="checkbox" id="done-7"> এই দিনটা শিখেছি</label>
+</article>
+
+</div></div>
+
+<!-- PHASE 2 -->
+<section class="band phase p2" id="phase2"><div class="wrap">
+<h2>Phase 2 · মানুষ আনা (Traffic আর Marketing)</h2>
+<p>Offer তৈরি। এখন মানুষকে জানাতে হবে: paid ads, social media post, আর affiliate দিয়ে অন্যদের মাধ্যমে বিক্রি। তিনটাই থাকে Marketing menu-তে।</p>
+</div></section>
+
+<div class="band p2" style="padding-block:0"><div class="wrap read">
+
+<article class="day" id="d8">
+<header><span class="num">8</span><div><p class="time">37:52–42:11</p><h3>Ads Manager</h3></div></header>
+<p class="lead">Meta Business Manager অনেক জটিল। নতুন business-এর এত জটিলতা লাগে না। GHL-এর <b>Ads Manager</b> হলো তার সহজ version, যেখানে দরকারি সবকিছু আছে।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Marketing → Ad Manager</code></p>
+<h4>মূল কথা</h4>
+<ul>
+<li>Google, LinkedIn, Facebook profile connect করা যায়। Facebook page, আর client যে ad account-এর access দিয়েছে, সেটাও connect হয়।</li>
+<li><b>এক জায়গা থেকে তিন channel</b> (Meta, Google, LinkedIn): campaign বানানো, statistics দেখা।</li>
+<li>Settings: <b>audience</b> বানানো, audience-কে segment করা, ad account, <b>conversions</b>।</li>
+<li>নতুন campaign: template থেকে (বিভিন্ন business-এর জন্য তৈরি ad set, objective) বা scratch থেকে। Objective সেট করা, ad set post করা, সব এখানেই।</li>
+<li><b>সবচেয়ে বড় সুবিধা:</b> ad-এর lead সোজা CRM-এ আসে, Zapier লাগে না। Contacts-এ প্রতিটা মানুষের activity দেখা যায়: কোথা থেকে এল, কী করল, কতটা convert হলো।</li>
+<li>সীমা: Meta Business Manager-এ customization অনেক বেশি। GHL-এরটা beginner-friendly, কিন্তু দরকারি সবকিছু হয়, ফলও মোটামুটি ভালো আসে।</li>
+</ul>
+<div class="box do"><b>নিজে করে দেখুন</b>Ads Manager-এ একটা template খুলে দেখুন objective, audience, ad set কোথায় কোথায় সেট হয়। খাতায় লিখুন: Objective → Audience → Ad set → Ad।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> Ad GHL থেকে চালালে lead track করা সহজ হয় কেন?</p><p><b>উত্তর:</b> Lead সরাসরি CRM-এ ঢোকে, আর contact-এর ভেতরে তার উৎস ও প্রতিটা step দেখা যায়।</p></details>
+<label class="done"><input type="checkbox" id="done-8"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d9">
+<header><span class="num">9</span><div><p class="time">42:12–46:15</p><h3>Social Planner</h3></div></header>
+<p class="lead">Business চালু, আপনি ব্যস্ত। প্রতিটা platform-এ আলাদা আলাদা post করা, ১০টা video কবে কোনটা যাবে schedule করা, অনেক ঝামেলা। <b>Social Planner</b> এক জায়গা থেকে সব platform-এ post আর schedule করে।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Marketing → Social Planner</code></p>
+<h4>কোন কোন platform connect হয়</h4>
+<p>Facebook, Google profile, Instagram (business profile), Threads, LinkedIn, TikTok, Pinterest, YouTube, GHL Community, Bluesky।</p>
+<h4>New Post বানাতে</h4>
+<ul class="flow"><li>Platform বাছাই (একসাথে সব)</li><li>প্রতিটার preview</li><li>Caption, follow-up comment</li><li>Reel / Story / Feed</li><li>Category, tags, photo</li><li>এখনই post বা schedule</li></ul>
+<ul>
+<li>Content, comments, <b>statistics</b> (impressions ইত্যাদি) এক জায়গায়।</li>
+<li><b>Social trends:</b> Google, Pinterest-এ এখন কী চলছে।</li>
+</ul>
+<div class="box"><b>Agency-তে কাজে লাগাবেন যেভাবে</b>যাদের অনেক platform, অনেক post, তাদের <b>social media manager</b> হয়ে এই এক tool দিয়েই কাজ করা যায়। বিদেশি client-দের কাছে social media manager-এর hourly আর monthly rate ভালো।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>নিজের দুইটা account (যেমন Facebook page আর LinkedIn) connect করে একটা post আগামীকালের জন্য schedule করুন।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> একই post Instagram-এ Reel হিসেবে আর Facebook-এ Feed-এ দিতে চাইলে কী করবেন?</p><p><b>উত্তর:</b> New Post-এ দুটো platform বাছাই করে প্রতিটার জন্য কোথায় যাবে (Reel/Feed) সেট করবেন, preview দেখে post বা schedule।</p></details>
+<label class="done"><input type="checkbox" id="done-9"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d10">
+<header><span class="num">10</span><div><p class="time">46:16–51:40</p><h3>Affiliate Manager</h3></div></header>
+<p class="lead">নতুন আম এনেছেন। যাদের social media-তে ভালো উপস্থিতি, তাদের বললেন: "তোমার নিজের একটা link দিচ্ছি। এই link থেকে যত বিক্রি হবে, প্রতিটায় তুমি নির্দিষ্ট % পাবে।" এটাই <b>affiliate marketing</b>।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Marketing → Affiliate Manager</code> · আগে Stripe connect লাগে</p>
+<h4>একটা affiliate campaign-এ যা থাকে</h4>
+<ul>
+<li>Main offer-এর funnel, আর তার ভেতরের product-গুলো।</li>
+<li>Affiliate-রা register করার জন্য একটা form বা ছোট funnel ("share করে আয় করো")।</li>
+<li>Campaign-এর হিসাব: শুরুর তারিখ, affiliate, customer, leads, commission, revenue। একসাথে অনেক campaign চালানো যায়।</li>
+</ul>
+<h4>Setup-এর ধাপ</h4>
+<ul class="flow"><li>Funnel বাছাই</li><li>প্রথম landing page বাছাই</li><li>Product বাছাই</li><li>Commission সেট</li><li>Affiliate assign</li></ul>
+<ul>
+<li>প্রতিটা affiliate একটা নিজস্ব ID সহ link পায়, যা আপনার domain-এর অধীনে বিক্রি track করে।</li>
+<li>Commission: % (যেমন 10%) অথবা flat টাকা।</li>
+<li><b>Multiple tiers:</b> ক কাউকে (খ) refer করল, খ কিনল, ক পেল 10% (Tier 1)। এবার খ যদি গ-কে refer করে, খ পাবে 10%, আর ক-ও একটা bonus পাবে, যেমন 5% (Tier 2)। Instructor-এর মতে GHL-এ সর্বোচ্চ ৭টা tier দেওয়া যায়, যা অন্য platform-এ বিরল।</li>
+<li>প্রতিটা affiliate-এর নিজের dashboard/portal: কত আয় হলো।</li>
+<li>Affiliate হাতে assign করা যায়, বা automation দিয়ে: কেউ form submit করলে সে নিজে থেকেই affiliate হয়ে নির্দিষ্ট campaign-এ যুক্ত হবে।</li>
+</ul>
+<div class="box"><b>Agency-তে কাজে লাগাবেন যেভাবে</b>GHL-এর কিছু feature আলাদা service হিসেবেই বিক্রি করা যায়। Client-এর জন্য পুরো affiliate system বানিয়ে দেওয়া তার একটা।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>কাগজে হিসাব করুন: Product ১০০০ টাকা, Tier 1 = 10%, Tier 2 = 5%। ক → খ → গ chain-এ গ কিনলে কে কত পাবে?</div>
+<details><summary>উত্তর মিলিয়ে নিন</summary><p>গ যে link দিয়ে কিনেছে সেটা খ-এর, তাই খ পাবে Tier 1 = ১০০ টাকা। ক খ-কে এনেছিল, তাই ক পাবে Tier 2 = ৫০ টাকা।</p></details>
+<label class="done"><input type="checkbox" id="done-10"> এই দিনটা শিখেছি</label>
+</article>
+
+</div></div>
+
+<!-- PHASE 3 -->
+<section class="band phase p3" id="phase3"><div class="wrap">
+<h2>Phase 3 · Lead সামলানো (CRM-এর আসল কাজ)</h2>
+<p>Lead এল। এখন তার সাথে কথা বলা, তাকে গুছিয়ে রাখা, কোন ধাপে আছে track করা, আর নিজে থেকে follow-up চালানো।</p>
+</div></section>
+
+<div class="band p3" style="padding-block:0"><div class="wrap read">
+
+<article class="day" id="d11">
+<header><span class="num">11</span><div><p class="time">51:41–55:32</p><h3>Conversations (এক inbox-এ সব message)</h3></div></header>
+<p class="lead">SMS, WhatsApp, Messenger, email… যত platform GHL-এ connect করা, সবগুলোর message আসে এক box-এ। এজন্যই একে বলে <b>unified inbox</b>।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Conversations</code></p>
+<h4>মূল কথা</h4>
+<ul>
+<li>একজন মানুষের identity (phone, email) সব জায়গায় এক হলে তার সব message <b>এক conversation</b>-এ থাকে। আলাদা হলে আলাদা conversation হয়।</li>
+<li>কোন মাধ্যমে reply দেবেন বদলানো যায়: SMS, Call, WhatsApp, <b>Internal Comment</b> (team-এর ভেতরের note)। Number থাকলে এখান থেকেই voice call।</li>
+<li>Favorite, mark as read, delete conversation।</li>
+</ul>
+<h4>পাশের panel-এ একজন contact-এর সব তথ্য</h4>
+<ul>
+<li>কোথা থেকে এসেছে (যেমন paid social, মানে paid ad)।</li>
+<li>কোন campaign-এ আছে, কোন <b>opportunity</b> (pipeline-এর ধাপ)।</li>
+<li>Task assign করা আছে কিনা, notes। Instructor একটা AI WhatsApp agent চালান যে lead-কে qualify বা disqualify করে notes-এ summary লেখে।</li>
+<li>Appointment, documents (contract sent, received, signed), payment (transaction, subscription, invoice)।</li>
+</ul>
+<div class="box do"><b>নিজে করে দেখুন</b>নিজের email দিয়ে Day 6-এর form পূরণ করুন। তারপর Conversations আর Contacts-এ গিয়ে নিজের contact খুঁজে দেখুন কী কী তথ্য এল।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> Internal Comment কেন দরকার?</p><p><b>উত্তর:</b> Customer দেখতে পায় না। Team-এর লোকজন নিজেদের মধ্যে ওই lead নিয়ে note রাখে।</p></details>
+<label class="done"><input type="checkbox" id="done-11"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d12">
+<header><span class="num">12</span><div><p class="time">55:33–59:05</p><h3>Contacts ও Smart List</h3></div></header>
+<p class="lead">CRM-এর মূল উদ্দেশ্য: সব lead এক জায়গায় গুছিয়ে রাখা, যাতে follow-up আর nurturing (ধীরে ধীরে সম্পর্ক গড়া) করা যায়। <b>Contacts</b> সেই জায়গা।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Contacts</code> (ভেতরে Smart Lists, Tasks, Companies)</p>
+<h4>মূল কথা</h4>
+<ul>
+<li>গুছিয়ে রাখার দুই উপায়: <b>tags</b> আর <b>Smart List</b>।</li>
+<li>Contact <b>export</b> করা যায়।</li>
+<li><b>Reactivation campaign:</b> পুরোনো lead বাইরে (Excel ইত্যাদিতে) থাকলে CSV <b>import</b> করে প্রতিটা column ঠিক field-এ map করুন, তারপর আবার target করুন।</li>
+<li><b>Tasks:</b> কোন contact-এর কী কাজ বাকি, due date কবে।</li>
+<li><b>Companies:</b> মানুষের নামের বদলে company ধরে খোঁজা। B2B market-এ কাজে লাগে।</li>
+<li>Contacts থেকে সরাসরি Conversation-এ যাওয়া যায়।</li>
+</ul>
+<h4>Smart List কী</h4>
+<p>Smart List হলো একটা saved filter: tag, business name, city, street address ইত্যাদি ধরে নির্দিষ্ট মানুষদের তালিকা। যেমন "শুধু high priority মানুষদের জন্য campaign": tag = high priority দিয়ে Smart List বানালে শুধু ওই ২ জন আসে, তারপর ওদেরকেই campaign পাঠানো যায়।</p>
+<div class="box do"><b>নিজে করে দেখুন</b>৫টা নকল contact বানান। দুজনকে "high priority" tag দিন। ওই tag দিয়ে Smart List বানিয়ে দেখুন শুধু দুজন আসে কিনা।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> Client-এর Excel-এ ২০০০ পুরোনো customer আছে। কী করবেন?</p><p><b>উত্তর:</b> CSV import, column-গুলো field-এ map, একটা tag দেওয়া (যেমন "old customer"), তারপর Smart List বানিয়ে reactivation campaign।</p></details>
+<label class="done"><input type="checkbox" id="done-12"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d13">
+<header><span class="num">13</span><div><p class="time">59:06–62:59</p><h3>Pipeline ও Opportunities</h3></div></header>
+<p class="lead">একটা Excel sheet ভাবুন। বাম দিকে নতুন lead ঢোকে, ডান দিকে শেষ ফল: কিনল, না হারিয়ে গেল। মাঝের প্রতিটা column একটা <b>stage</b>। এটাই <b>pipeline</b>।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Opportunities → Pipelines</code></p>
+<h4>Call Booking Pipeline (video-র example)</h4>
+<ul class="flow"><li>New Lead</li><li>Call Booked</li><li>No Show</li><li>Interested</li><li>Not Interested</li><li>Purchased</li></ul>
+<h4>আরেকটা example</h4>
+<ul class="flow"><li>New Lead</li><li>Replied</li><li>Survey Sent</li><li>Survey Submitted</li><li>Call Attended</li></ul>
+<ul>
+<li>প্রতিটা business-এর কাজই একটা pipeline ধরে চলে (কাঁচামাল → তৈরি → বিতরণ)। Marketing-ও তাই।</li>
+<li>আলাদা পরিস্থিতিতে আলাদা pipeline।</li>
+<li>Pipeline-এ থাকা প্রতিটা lead-কে বলে <b>opportunity</b>।</li>
+<li>Stage বদলানো হাতে করা যায়, আবার automation-এও: কোনো ঘটনা ঘটলে (trigger) lead নিজে পরের stage-এ যায়। এটা Day 14-এ।</li>
+</ul>
+<div class="box do"><b>নিজে করে দেখুন</b>একটা dental clinic-এর জন্য ৬টা stage-এর pipeline কাগজে আঁকুন, তারপর GHL-এ বানান।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> "No Show" stage কেন রাখা দরকার?</p><p><b>উত্তর:</b> যারা call book করে আসেনি, তাদের আলাদা করে follow-up করা যায়। নইলে এরা হারিয়ে যায়।</p></details>
+<label class="done"><input type="checkbox" id="done-13"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d14">
+<header><span class="num">14</span><div><p class="time">63:00–73:25 · সবচেয়ে বড় class</p><h3>Automation ও Workflow</h3></div></header>
+<p class="lead">CRM যত বেশি customizable automation দেয়, তত powerful। GHL-এর automation-ই পুরো backend-এর hub। সব automation একটাই সূত্রে চলে: <b>"এটা হলে (Trigger) → এটা করো (Action)"</b>।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Automation → Workflows</code></p>
+<ul class="flow"><li>Trigger: Form Submitted</li><li>Action: Send Email</li></ul>
+<h4>নতুন workflow শুরু করার ৫ উপায়</h4>
+<ul>
+<li><b>Start from Scratch</b>: শূন্য থেকে।</li>
+<li><b>Build Using AI</b>: prompt দিয়ে। ৩-৪ step-এর workflow পারে, তবে instructor এখনো 100% নির্ভুল কাজ করতে দেখেননি।</li>
+<li><b>Select from Template</b>: GHL-এর recipe (appointment, communication, lead nurture, convert lead)। Preview-তে trigger, condition, action দেখা যায়।</li>
+<li><b>Import from a Campaign</b>: পুরোনো campaign-এর automation।</li>
+<li><b>Company-based Workflow</b>।</li>
+</ul>
+<h4>প্রথম workflow (video-তে বানানো)</h4>
+<ul>
+<li>Trigger: <b>Form Submitted</b>, আর কোন form সেটা বাছাই করুন।</li>
+<li>Action: <b>Send Email</b>। Email-এ link, image, HTML, attachment দেওয়া যায়।</li>
+<li>একটা funnel-এর ৪-৫টা workflow একটা <b>folder</b>-এ রাখুন।</li>
+</ul>
+<h4>Real example ১: নতুন lead</h4>
+<ul class="flow"><li>Form submit ("Secure Your Seat Pop-up")</li><li>Stage → New Leads</li><li>Tag: new_leads_didnt_purchase</li><li>Confirmation email</li><li>Wait</li><li>Follow-up</li></ul>
+<h4>Real example ২: কেউ কিনলে</h4>
+<ul>
+<li>দুইটা trigger: product কিনলে, অথবা কাউকে হাতে Purchased stage-এ টেনে আনলে।</li>
+<li>আগের follow-up workflow (যেখানে "কিনুন, কিনুন" <b>drip campaign</b> চলছিল) থেকে বের করে দেওয়া। নইলে কেনার পরেও "কিনুন" email যাবে।</li>
+<li>পুরোনো tag সরানো, <b>opportunity value</b> যোগ করা, নতুন stage-এ নেওয়া, product delivery email পাঠানো।</li>
+</ul>
+<h4>ভালো অভ্যাস</h4>
+<ul>
+<li>প্রতিটা step-এর নাম এমন দিন যেন ভেতরে না ঢুকেই বোঝা যায় কী হচ্ছে। পরে অন্য কেউ (বা আপনি নিজে) কাজ করতে সুবিধা হবে।</li>
+<li><b>Simple দিয়ে শুরু করুন।</b> Traditional, সহজ automation-ই সবচেয়ে বেশি লাগে। জটিল automation client-রা কৌতূহল থেকে বানায়, কিছুদিন পর আর খবর থাকে না।</li>
+</ul>
+<h4>আরও যা আছে</h4>
+<ul>
+<li>Trigger-এর ধরন: contact-related, events, appointment ইত্যাদি। Condition দিয়ে আলাদা <b>path</b> (if/else)।</li>
+<li><b>Apps:</b> GHL App Marketplace থেকে app যোগ করলে নতুন action আসে। যেমন Fathom: "List recordings", "Fetch transcript"।</li>
+<li><b>Statistics view:</b> কোন email open হলো। <b>Errors</b>, <b>version history</b>।</li>
+<li><b>Settings:</b> কোথা থেকে পাঠানো হবে, একজন আবার ঢুকতে পারবে কিনা (re-entry), multiple opportunities।</li>
+<li><b>Test run</b> আর <b>execution logs</b>: কোথায় কী execute হলো, কে enroll হলো। ভুল খোঁজার জায়গা।</li>
+</ul>
+<div class="box"><b>Agency-তে কাজে লাগাবেন যেভাবে</b>Appointment booking funnel-এর মতো একই কাজ বারবার করতে হয়। Simple funnel + website + basic automation একসাথে একটা <b>snapshot</b> বানিয়ে বিক্রি করা যায়।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>এই workflow বানান: Form Submitted → Add Tag "new lead" → Send Email "ধন্যবাদ" → Wait 1 day → Send Email "কোনো প্রশ্ন আছে?" নিজের email দিয়ে test করে execution logs দেখুন।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> কেউ কেনার পরেও "এখনই কিনুন" email পাচ্ছে। সমস্যা কোথায়?</p><p><b>উত্তর:</b> Purchase workflow-এ তাকে আগের follow-up (drip) workflow থেকে বের করা হয়নি।</p></details>
+<label class="done"><input type="checkbox" id="done-14"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d15">
+<header><span class="num">15</span><div><p class="time">73:26–77:51</p><h3>Email Marketing ও Campaign</h3></div></header>
+<p class="lead">একসাথে অনেক মানুষকে email পাঠানো, আগে থেকে schedule করা, আর কে খুলল দেখা। SMS campaign-ও একইভাবে চালানো যায়।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Marketing → Emails</code> (Campaigns, Templates)</p>
+<h4>Template বানানোর ৩ উপায়</h4>
+<ul>
+<li><b>Design (drag &amp; drop)</b></li>
+<li><b>Code editor:</b> ChatGPT বা Claude-কে বলে HTML code নিয়ে বসিয়ে দিন।</li>
+<li><b>Plain text</b></li>
+</ul>
+<p>GHL-এর নিজের বিশাল template collection আছে, প্রায় প্রতিটা business-এর জন্য। অন্যের snapshot কেনার আগেই এগুলো একটু বদলে ব্যবহার করা যায়। Template folder-এ সাজানো যায় (যেমন "re-engagement series")।</p>
+<h4>Campaign চালানোর ধাপ</h4>
+<ul class="flow"><li>Template বাছাই</li><li>Sender name, from email</li><li>Recipient: Smart List</li><li>Tracking</li><li>Schedule / batch schedule</li><li>Review &amp; send</li></ul>
+<ul>
+<li>Campaign-এর ধরন: Email Campaigns, Workflow Campaigns, Bulk Action Campaigns।</li>
+<li>১০–১৫ দিনের campaign আগেই schedule করে রাখা যায় (যেমন ১৫ দিনে ১৫টা email)।</li>
+<li>Statistics: কয়টা delivered, open ইত্যাদি।</li>
+</ul>
+<div class="box do"><b>নিজে করে দেখুন</b>Day 12-এর Smart List-কে একটা welcome email schedule করুন। পাঠানোর পর statistics দেখুন।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> Recipient হিসেবে সব contact না দিয়ে Smart List কেন?</p><p><b>উত্তর:</b> ঠিক মানুষকে ঠিক বার্তা যায়। অদরকারি email কম যায়, ফলও ভালো আসে।</p></details>
+<label class="done"><input type="checkbox" id="done-15"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d16">
+<header><span class="num">16</span><div><p class="time">77:52–81:14</p><h3>Snippets (তৈরি reply)</h3></div></header>
+<p class="lead">একটা campaign থেকে একই ধরনের প্রশ্ন বারবার আসে। প্রতিবার নতুন করে লেখা বা কোথাও থেকে copy-paste করার বদলে আগে থেকে <b>snippet</b> (তৈরি করা reply) বানিয়ে রাখুন।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> Conversations-এর ভেতরে snippets · নতুন snippet: Text Snippet অথবা Email Snippet</p>
+<ul>
+<li>Snippet-এ লেখা, link, <b>custom value</b> (যেমন contact-এর নাম নিজে থেকে বসবে) দেওয়া যায়। Preview দেখা যায়।</li>
+<li>Save করার পর নাম দিয়ে search করলেই পাওয়া যায়।</li>
+<li>Conversation-এ বসে snippet বাছাই করে send। Text message-এ সবচেয়ে বেশি কাজে লাগে।</li>
+</ul>
+<div class="box do"><b>নিজে করে দেখুন</b>তিনটা text snippet বানান: "দাম কত?", "কোথায় অবস্থিত?", "Appointment কীভাবে নেব?" প্রতিটায় contact-এর নামের custom value দিন।</div>
+<label class="done"><input type="checkbox" id="done-16"> এই দিনটা শিখেছি</label>
+</article>
+
+</div></div>
+
+<!-- PHASE 4 -->
+<section class="band phase p4" id="phase4"><div class="wrap">
+<h2>Phase 4 · Booking, টাকা নেওয়া, Course আর Report</h2>
+<p>যে feature-গুলো GHL-কে আরও শক্তিশালী করে: appointment, payment, invoice, contract, course বিক্রি, আর সবকিছুর হিসাব এক dashboard-এ।</p>
+</div></section>
+
+<div class="band p4" style="padding-block:0"><div class="wrap read">
+
+<article class="day" id="d17">
+<header><span class="num">17</span><div><p class="time">81:15–87:59</p><h3>Calendar (appointment booking)</h3></div></header>
+<p class="lead">Doctor আর local business-এর সবচেয়ে বড় দরকার appointment। আগে booking, reminder সব automation দিয়ে বানাতে হতো। এখন calendar নিজেই বেশিরভাগ কাজ করে দেয়।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Calendars</code> · settings: <code>Calendar Settings</code></p>
+<h4>Calendar-এর ধরন</h4>
+<ul>
+<li><b>Personal Booking</b>: একজনের সাথে।</li>
+<li><b>Round Robin</b>: team-এর মধ্যে পালা করে booking ভাগ হয়। Sales call আর onboarding-এ সবচেয়ে বেশি ব্যবহার।</li>
+<li><b>Class Booking</b> আর <b>Collective Booking</b>।</li>
+</ul>
+<h4>Settings-এ যা আছে</h4>
+<ul>
+<li><b>Groups:</b> ৫-৬টা calendar এক জায়গায় দেখানো, যাতে মানুষ আলাদা আলাদা service book করতে পারে। <b>Service menu</b>, rooms, equipment।</li>
+<li><b>Preferences</b> (সপ্তাহ কবে শুরু), <b>availability</b> (প্রতিটা team member কবে free; My Profile থেকেও সেট করা যায়)।</li>
+<li><b>Connections:</b> Google Calendar sync (দুই দিকে, তাই double booking হয় না), Calendly, Google Meet, Zoom, Microsoft Teams। Google account connect করলে Calendar আর Meet দুটোই একসাথে হয়।</li>
+</ul>
+<h4>নতুন calendar বানাতে (Round Robin)</h4>
+<ul>
+<li>নাম, team member, কত মিনিটের meeting, availability।</li>
+<li>Advanced: icon, description, group, <b>meeting invite title</b>। Client-রা প্রায়ই জিজ্ঞেস করে "শুধু আমার নাম কেন দেখায়?" এখানে custom title দিন, যেমন contact name + user name দিয়ে সুন্দর একটা লেখা।</li>
+<li>Staff ও location priority, meeting location (Zoom/Meet)।</li>
+<li><b>Booking rules:</b> meeting-এর মাঝে বিরতি, কতদিন আগে book করতে হবে, আবার কতদিন পর book করা যাবে, "hide X% of available slots" (busy দেখানোর জন্য)।</li>
+<li>Booking-এর আগে একটা <b>form</b>: আগে প্রশ্নের উত্তর, তারপর booking। এতে lead-এর তথ্য আগেই হাতে আসে।</li>
+<li><b>Payment</b> নিয়ে booking: টাকা দিলে তবেই book হবে।</li>
+</ul>
+<h4>Notifications &amp; Policies</h4>
+<p>Booked, no-show, cancel, reschedule, reminder: কে পাবে (contact, assigned user), কতগুলো, কখন। যেমন reminder: appointment-এর ১০ মিনিট, ১ ঘণ্টা, ২৪ ঘণ্টা আগে। Custom email লাগলে এখনো automation লাগে, কিন্তু সাধারণ কাজ এখান থেকেই on করে দেওয়া যায়।</p>
+<div class="box"><b>Agency-তে কাজে লাগাবেন যেভাবে</b>Doctor আর local business-এর calendar সারাক্ষণ appointment-এ ভরা থাকে। Calendar + reminder + no-show follow-up setup করে দেওয়া তাদের কাছে খুব দরকারি একটা service।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>একটা ৩০ মিনিটের "Free consultation" calendar বানান: booking-এর আগে ৩ প্রশ্নের form, আর ২৪ ঘণ্টা ও ১ ঘণ্টা আগে reminder। নিজে একটা book করে দেখুন।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> একটা clinic-এ ৩ জন doctor, যেকোনো একজন free থাকলেই চলবে। কোন ধরন?</p><p><b>উত্তর:</b> Round Robin।</p></details>
+<label class="done"><input type="checkbox" id="done-17"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d18">
+<header><span class="num">18</span><div><p class="time">88:00–93:57</p><h3>Payment Integration ও Product</h3></div></header>
+<p class="lead">Job post-এ client-রা প্রায়ই চিন্তিত থাকে: "তুমি কি payment integrate করতে পারবে?" আসলে কাজটা খুব সহজ, কয়েকটা click। দুইটা জিনিস আলাদা করে বুঝুন:</p>
+<ul>
+<li><b>Billing:</b> আপনার sub-account-এর GHL খরচ কোন card থেকে কাটবে।</li>
+<li><b>Payment integration:</b> আপনার customer-এর দেওয়া টাকা কোথায় যাবে।</li>
+</ul>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Payments → Integrations</code> · <code>Payments → Products</code></p>
+<h4>Payment gateway</h4>
+<ul>
+<li>Option: <b>Stripe</b>, PayPal, Square। বেশিরভাগ মানুষ Stripe ব্যবহার করে, এটাই best।</li>
+<li>Stripe আর Square recurring (প্রতি মাসে কাটা) payment নেয়। Instructor-এর ধারণা PayPal recurring নেয় না। এটা নিজে একবার যাচাই করে নেবেন।</li>
+<li>Connect with Stripe → Stripe-এর login page → email, password → connected। কোন payment method চালু থাকবে, সেটা GHL আর Stripe dashboard দুই জায়গা থেকেই বাছাই করা যায়।</li>
+</ul>
+<h4>Product বানানো</h4>
+<ul>
+<li>নাম, details, label, <b>tax</b>, statement descriptor (card statement-এ যা দেখাবে), ছবি।</li>
+<li><b>One-time</b> নাকি <b>recurring</b>। Recurring হলে monthly/weekly/daily, আর কতবার (যেমন monthly ৩ বার)।</li>
+<li>Track inventory, variants (size, color), একাধিক price, search engine listing।</li>
+<li><b>Import:</b> Stripe-এ আগের product থাকলে সরাসরি import। অনেক product হলে <b>CSV</b>: sample download → পূরণ → upload &amp; preview → import।</li>
+</ul>
+<h4>আরও</h4>
+<p><b>Payment links</b> (কাউকে link পাঠিয়ে টাকা নেওয়া, অনেকটা Wise বা Payoneer-এর মতো সুবিধা), <b>subscriptions</b>, <b>orders</b> track, <b>coupons</b> (schedule, active করা), <b>gift cards</b>।</p>
+<div class="box"><b>Agency-তে কাজে লাগাবেন যেভাবে</b>Client-রা payment integration নিয়ে ভয় পায়। আপনি যদি আত্মবিশ্বাসের সাথে বলতে পারেন "Stripe connect, product, recurring, coupon সব আমি সেট করে দেব", সেটাই একটা বড় selling point।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>একটা recurring product বানান: "Monthly coaching", প্রতি মাসে, ৩ মাস। তারপর CSV sample download করে ৩টা product পূরণ করে import করুন।</div>
+<label class="done"><input type="checkbox" id="done-18"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d19">
+<header><span class="num">19</span><div><p class="time">93:58–100:10</p><h3>Invoice, Documents ও Contract</h3></div></header>
+<p class="lead">টাকা চাওয়ার রসিদ (invoice) আর চুক্তিপত্র (contract): দুটোই GHL থেকে বানানো, পাঠানো আর automation-এ চালানো যায়।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Payments → Invoices</code> · <code>Payments → Documents &amp; Contracts</code></p>
+<h4>Invoice</h4>
+<ul>
+<li>New invoice (একবারের), new recurring invoice, CSV দিয়ে import।</li>
+<li><b>Template:</b> দুইটা business থাকলে দুই রকম template। Automation দিয়ে কে কোন template পাবে ঠিক করা যায়।</li>
+<li><b>Invoice trigger:</b> sent, paid, viewed, partially paid, unpaid।</li>
+<li><b>Invoice action:</b> send invoice / send recurring invoice। কোন user থেকে, কোন template, payment mode <b>live</b> নাকি <b>test</b>, channel email নাকি text।</li>
+<li><b>Test mode</b> দিয়ে আসল টাকা ছাড়াই পুরো system test করা যায়।</li>
+<li><b>Currency:</b> location বাংলাদেশ হলে টাকা দেখায়। Dollar-এ বদলালে সব হিসাব dollar-এ হয়। বিদেশি client-এর account-এ এটা ঠিক করে নেবেন।</li>
+</ul>
+<h4>Contract (instructor-এর real project)</h4>
+<p>Client আমেরিকায় জমি বিক্রেতা আর ক্রেতার মাঝে middleman। তার পুরো GHL contract-কেন্দ্রিক।</p>
+<ul class="flow"><li>PDF contract upload</li><li>ফাঁকা জায়গায় custom field map</li><li>Contact-এর তথ্য দিয়ে নিজে থেকে পূরণ</li><li>Client শুধু send করে</li><li>অপরজন sign করে</li></ul>
+<ul>
+<li>Sign হলে GHL signature-এর প্রমাণ (কীভাবে, কখন, electronic) দেয়, যা USA-র আইনি শর্ত মোটামুটি পূরণ করে।</li>
+<li>নিজেও বানানো যায়: New Document → blank page → plus icon দিয়ে উপাদান যোগ।</li>
+</ul>
+<div class="box do"><b>নিজে করে দেখুন</b>একটা "Service agreement" document বানান, যেখানে client-এর নাম আর email custom field থেকে নিজে বসবে। নিজের contact-কে পাঠিয়ে sign করে দেখুন।</div>
+<label class="done"><input type="checkbox" id="done-19"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d20">
+<header><span class="num">20</span><div><p class="time">100:11–105:52</p><h3>Membership, Course ও Client Portal</h3></div></header>
+<p class="lead">ফলের দোকানি এখন expert। সে নিজের system মানুষকে শেখাতে course বিক্রি করবে। Course, login portal, certificate, community, সবই GHL দেয়। আপনি শুধু setup করবেন।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Memberships</code></p>
+<h4>মূল কথা</h4>
+<ul>
+<li><b>Client portal:</b> নিজের URL, custom domain দেওয়া যায়, login page নিজের branding দিয়ে design করা যায়।</li>
+<li><b>Course dashboard:</b> কয়জন sign up, start, complete করল।</li>
+<li>Course একটা <b>product</b>। ভেতরে module → sub-module → lesson (video ইত্যাদি)। Publish করতে হয়।</li>
+<li>Live sessions, settings (branding, theme), comments।</li>
+<li><b>Offer-এ convert না করলে course বিক্রি করা যাবে না।</b> এটা মনে রাখবেন।</li>
+<li><b>Credentials/Certificate:</b> course শেষে certificate। <b>Communities:</b> group।</li>
+<li>নতুন course: Start from Scratch (title, description, thumbnail, pricing) অথবা <b>Import from Kajabi</b>।</li>
+<li>Preview দিয়ে দেখা member-রা কী দেখবে। Custom code-ও দেওয়া যায়।</li>
+<li><b>Branded mobile app:</b> নিজের brand-এর app icon আর onboarding।</li>
+<li>Member যে email দিয়ে কিনেছে সেটা দিয়ে login করে portal-এ নিজের progress আর কেনা জিনিস দেখে।</li>
+</ul>
+<div class="box do"><b>নিজে করে দেখুন</b>"GHL basics" নামে ১ module, ২ lesson-এর একটা course বানান (যেকোনো ছোট video দিয়ে)। Offer-এ convert করে preview দেখুন।</div>
+<details><summary>নিজেকে প্রশ্ন করুন</summary><p><b>প্রশ্ন:</b> Course বানালেন, কিন্তু checkout-এ দেখা যাচ্ছে না। কী বাকি?</p><p><b>উত্তর:</b> Course-কে offer-এ convert করা।</p></details>
+<label class="done"><input type="checkbox" id="done-20"> এই দিনটা শিখেছি</label>
+</article>
+
+<article class="day" id="d21">
+<header><span class="num">21</span><div><p class="time">105:53–110:49</p><h3>Reporting, Dashboard ও সমাপ্তি</h3></div></header>
+<p class="lead">Front-end আর backend-এ যা হচ্ছে, সবকিছুর সারাংশ এক জায়গায়। Dashboard সবার আগে চোখে পড়ে, কিন্তু instructor এটা শেষে দেখিয়েছেন, কারণ বাকি সব বুঝলে তবেই dashboard-এর মানে বোঝা যায়।</p>
+<p class="path"><b>GHL-এ কোথায়:</b> <code>Reporting</code> · <code>Dashboard</code></p>
+<h4>Reporting-এ যা আছে</h4>
+<p>Facebook ads আর Google Ads-এর performance, call report, appointment report, local marketing audit, SEO heatmap audit, local search rankings।</p>
+<h4>Custom Dashboard</h4>
+<ul>
+<li>Job post-এ প্রায়ই চায়: "custom dashboard বানাতে পারবে?"</li>
+<li>Edit dashboard → <b>Add New Widget</b>।</li>
+<li>Add Dashboard: blank, <b>template library</b> থেকে, বা আগেরটা clone করে।</li>
+<li>Template business অনুযায়ী: doctor-এর জন্য appointment booking, local business-এর জন্য call booking, Lead Engagement, Lead Attribution।</li>
+<li>Agency level-এ custom code দিয়ে পুরো চেহারা বদলানো, মানে <b>white label</b>। এটা আলাদা, আরও গভীর বিষয়।</li>
+</ul>
+<div class="box"><b>Instructor-এর শেষ কথা</b>Feature জানা হলো প্রথম ধাপ। আসল কাজ: একটা job post ("এই উদ্দেশ্যে একটা funnel বানাও") নিয়ে শুরু থেকে delivery পর্যন্ত পুরো system বানানো। প্রতিটা funnel-এর একটা নির্দিষ্ট উদ্দেশ্য থাকতে হবে, নইলে funnel কাজ করে না।</div>
+<div class="box do"><b>নিজে করে দেখুন</b>Template library থেকে একটা dashboard নিন, একটা নতুন widget যোগ করুন (যেমন এই মাসের নতুন contact)।</div>
+<label class="done"><input type="checkbox" id="done-21"> এই দিনটা শিখেছি</label>
+</article>
+
+</div></div>
+
+<!-- AGENCY -->
+<section class="band" id="agency" style="background:var(--soft)">
+<div class="wrap">
+<h2>Agency-তে কোনটা বিক্রি করবেন</h2>
+<p class="read">Video-তে instructor যেসব service আর দামের কথা বলেছেন (বিদেশি client-দের জন্য)। দামগুলো তাঁর অনুমান, বাজার ভেদে কমবেশি হবে।</p>
+<div class="bars read">
+<div class="bar"><span>Landing page + funnel steps</span><div class="rail"><div class="fill" style="left:18.75%;width:18.75%">$150–300</div></div></div>
+<div class="bar"><span>Website + CRM (পুরো system)</span><div class="rail"><div class="fill" style="left:62.5%;width:37.5%">$500–800</div></div></div>
+</div>
+<p class="mute small read">Bar-এর scale: $0 থেকে $800।</p>
+<div class="grid2">
+<div class="card"><h3>Funnel design</h3><p>Salon, coaching, clinic, coach, consultant। শুধু ভালো design আর step সাজিয়ে দিলেই কাজ। (Day 1)</p></div>
+<div class="card"><h3>Website + CRM</h3><p>যাদের website নেই, slow, বা mobile-friendly না। WordPress থাকলেও GHL-এর সাথে জোড়া। (Day 2)</p></div>
+<div class="card"><h3>Social media manager</h3><p>অনেক platform-এ নিয়মিত post লাগে যাদের। Hourly বা monthly। (Day 9)</p></div>
+<div class="card"><h3>Affiliate system</h3><p>Client-এর জন্য commission, tier আর affiliate portal সহ পুরো system। (Day 10)</p></div>
+<div class="card"><h3>Quiz / survey funnel</h3><p>Typeform বা ScoreApp-এর বদলে GHL-এ lead scoring। (Day 7)</p></div>
+<div class="card"><h3>Calendar ও reminder</h3><p>Doctor আর local business। Booking, reminder, no-show follow-up। (Day 17)</p></div>
+<div class="card"><h3>Payment setup</h3><p>Stripe, product, recurring, coupon। Client-রা এটা নিয়ে ভয় পায়। (Day 18)</p></div>
+<div class="card"><h3>Snapshot বিক্রি</h3><p>Simple funnel + website + basic automation একসাথে বারবার বিক্রি। (Day 14)</p></div>
+<div class="card"><h3>Custom dashboard</h3><p>Job post-এ প্রায়ই চাওয়া হয়। (Day 21)</p></div>
+</div>
+</div>
+</section>
+
+<!-- PLAN -->
+<section class="band" id="plan">
+<div class="wrap read">
+<h2>শেখার plan (আমার পরামর্শ)</h2>
+<p>Video-র ক্রম ধরে, প্রতিটা phase এক সপ্তাহে। প্রতিদিন একটা Day পড়ুন, তার "নিজে করে দেখুন" কাজটা করুন, তারপর টিক দিন।</p>
+<ul class="steps">
+<li><b>সপ্তাহ ১</b><strong>Phase 1 · Day 1–7</strong><br><span class="small">systeme.io-তে builder practice, তারপর GHL trial</span></li>
+<li><b>সপ্তাহ ২</b><strong>Phase 2 · Day 8–10</strong><br><span class="small">নিজের page connect করে post schedule</span></li>
+<li><b>সপ্তাহ ৩</b><strong>Phase 3 · Day 11–16</strong><br><span class="small">Automation-এ সবচেয়ে বেশি সময় দিন</span></li>
+<li><b>সপ্তাহ ৪</b><strong>Phase 4 · Day 17–21</strong><br><span class="small">শেষে একটা পুরো demo project</span></li>
+</ul>
+<h3 style="margin-top:26px">শেষের demo project (portfolio-র জন্য)</h3>
+<p>একটা কাল্পনিক dental clinic-এর জন্য বানান: landing page (funnel) → booking form → Round Robin calendar → pipeline (New Lead থেকে Purchased) → automation (confirmation, reminder, no-show follow-up) → একটা dashboard। Screen record করে রাখুন। Client-কে দেখানোর জন্য এটাই আপনার প্রথম portfolio।</p>
+<h3 style="margin-top:26px">Instructor-এর টিপস</h3>
+<ul>
+<li>Builder practice-এর জন্য <b>systeme.io</b> free account। GHL trial-এ card লাগে।</li>
+<li>যেকোনো feature আটকালে <a href="https://help.gohighlevel.com" rel="noopener">GHL support portal</a>-এ খুঁজুন, নিজের ভাষায় খাতায় লিখুন।</li>
+<li>Automation simple দিয়ে শুরু করুন। জটিল জিনিস এখনই লাগবে না।</li>
+<li>Workflow-এর প্রতিটা step-এর নাম পরিষ্কার রাখুন।</li>
+<li>Trial থাকলে প্রতিটা menu নিজে ঘুরে দেখুন। ছোটখাটো জিনিস নিজে খুঁজলেই বোঝা যায়।</li>
+</ul>
+</div>
+</section>
+
+<!-- GLOSSARY -->
+<section class="band" id="gloss" style="background:var(--soft)">
+<div class="wrap read">
+<h2>শব্দকোষ</h2>
+<p>Video-তে আসা English term-গুলোর সহজ মানে।</p>
+<table class="stack">
+<thead><tr><th>শব্দ</th><th>সহজ মানে</th></tr></thead>
+<tbody>
+<tr><td>Lead</td><td>যে মানুষ আগ্রহ দেখিয়েছে (নাম, phone দিয়েছে), কিন্তু এখনো কেনেনি।</td></tr>
+<tr><td>Funnel</td><td>একটা offer-এর জন্য কয়েকটা page-এর পথ, যেখানে মানুষ একটাই কাজ করে।</td></tr>
+<tr><td>Landing page</td><td>Ad-এ click করার পর মানুষ যে page-এ নামে।</td></tr>
+<tr><td>CTA</td><td>Call to Action: "এখনই book করুন"-এর মতো button বা লেখা।</td></tr>
+<tr><td>A/B testing</td><td>দুই রকম design চালিয়ে দেখা কোনটা বেশি কাজ করে।</td></tr>
+<tr><td>Lead magnet</td><td>নাম/email-এর বদলে দেওয়া free কিছু (guide, discount)।</td></tr>
+<tr><td>Opt-in</td><td>মানুষ নিজে থেকে form পূরণ করে যোগাযোগের অনুমতি দেওয়া।</td></tr>
+<tr><td>Conversion rate</td><td>যত মানুষ এল, তার কত শতাংশ আসল কাজটা করল।</td></tr>
+<tr><td>CRM</td><td>Customer Relationship Management: সব customer-এর তথ্য আর যোগাযোগ এক জায়গায়।</td></tr>
+<tr><td>Contact</td><td>CRM-এ একজন মানুষের রেকর্ড।</td></tr>
+<tr><td>Tag</td><td>Contact-এর গায়ে লাগানো লেবেল (যেমন "high priority")।</td></tr>
+<tr><td>Custom field</td><td>নিজের বানানো তথ্যের ঘর (যেমন "বাজেট")।</td></tr>
+<tr><td>Custom value</td><td>বারবার ব্যবহারের তথ্য, যা message-এ নিজে থেকে বসে।</td></tr>
+<tr><td>Smart List</td><td>Filter দিয়ে বানানো contact-এর saved তালিকা।</td></tr>
+<tr><td>Pipeline</td><td>Lead-এর যাত্রার ধাপগুলো, বাম থেকে ডানে।</td></tr>
+<tr><td>Stage</td><td>Pipeline-এর একটা ধাপ (column)।</td></tr>
+<tr><td>Opportunity</td><td>Pipeline-এ থাকা একটা সম্ভাব্য বিক্রি।</td></tr>
+<tr><td>Workflow</td><td>Automation-এর পুরো ধারা (trigger + actions)।</td></tr>
+<tr><td>Trigger</td><td>যে ঘটনায় automation শুরু হয় ("form submit হলে")।</td></tr>
+<tr><td>Action</td><td>Automation যা করে ("email পাঠাও")।</td></tr>
+<tr><td>Drip campaign</td><td>সময় নিয়ে ধাপে ধাপে পাঠানো email/SMS-এর ধারা।</td></tr>
+<tr><td>Nurturing</td><td>নিয়মিত যোগাযোগে lead-এর আস্থা বাড়ানো।</td></tr>
+<tr><td>Reactivation</td><td>পুরোনো, চুপ থাকা contact-দের আবার সক্রিয় করা।</td></tr>
+<tr><td>Order bump</td><td>Checkout-এর সময় ছোট একটা অতিরিক্ত জিনিস কেনার প্রস্তাব।</td></tr>
+<tr><td>Snapshot</td><td>একটা account-এর funnel, website, automation-এর তৈরি copy, যা অন্য account-এ বসানো যায়।</td></tr>
+<tr><td>Sub-account</td><td>Agency-র ভেতরে একজন client-এর আলাদা GHL account।</td></tr>
+<tr><td>White label</td><td>GHL-কে নিজের brand-এর নামে চালানো।</td></tr>
+<tr><td>Embed</td><td>এক জায়গার জিনিস (form) অন্য website-এ বসানো।</td></tr>
+<tr><td>Pixel</td><td>Website-এ বসানো code যা ad platform-কে visitor-এর কাজ জানায়।</td></tr>
+<tr><td>Schema markup</td><td>Search engine-কে page-এর বিষয় বোঝানোর বিশেষ code।</td></tr>
+<tr><td>AEO</td><td>Answer Engine Optimization: AI search-এ দেখা যাওয়ার কৌশল।</td></tr>
+<tr><td>GBP</td><td>Google Business Profile: Google Maps-এ business-এর তথ্য আর review।</td></tr>
+<tr><td>Affiliate</td><td>Commission-এর বিনিময়ে আপনার product প্রচার করা মানুষ।</td></tr>
+<tr><td>Tier</td><td>Affiliate-এর refer-এর স্তর (Tier 1, Tier 2…)।</td></tr>
+<tr><td>Round Robin</td><td>Team-এর মধ্যে পালা করে booking ভাগ করা।</td></tr>
+<tr><td>No-show</td><td>Appointment নিয়ে না আসা।</td></tr>
+<tr><td>Recurring payment</td><td>নির্দিষ্ট সময় পরপর নিজে থেকে কাটা টাকা (subscription)।</td></tr>
+<tr><td>Payment gateway</td><td>Online টাকা নেওয়ার service (Stripe, PayPal)।</td></tr>
+<tr><td>Variant</td><td>একই product-এর ভিন্ন রূপ (size, color)।</td></tr>
+<tr><td>A2P</td><td>USA-তে business থেকে SMS পাঠানোর registration নিয়ম।</td></tr>
+<tr><td>Client portal</td><td>Customer-এর login করে নিজের course, কেনাকাটা দেখার জায়গা।</td></tr>
+<tr><td>B2B</td><td>Business থেকে business-এ বিক্রি।</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- NEXT -->
+<section class="band" id="next">
+<div class="wrap read">
+<h2>Video-তে নেই, কিন্তু agency চালাতে লাগবে</h2>
+<p>এই class feature-এর overview। নিজের agency চালাতে গেলে নিচের বিষয়গুলোও শিখতে হবে। এগুলো video-তে আলোচনা হয়নি, তাই পরের ধাপে রাখুন।</p>
+<ul>
+<li><b>Agency account বনাম sub-account:</b> আপনার agency-র main account থেকে প্রতিটা client-এর আলাদা sub-account কীভাবে বানাবেন ও চালাবেন।</li>
+<li><b>Snapshot বানানো ও বসানো:</b> একটা কাজ বারবার বিক্রি করার মূল হাতিয়ার।</li>
+<li><b>Phone আর email setup:</b> SMS আর email পাঠানোর জন্য GHL-এর নিজের phone/email system (LC Phone, LC Email) বা Twilio/Mailgun।</li>
+<li><b>A2P 10DLC registration:</b> USA-র client-দের SMS পাঠাতে এটা বাধ্যতামূলক।</li>
+<li><b>Domain connect (DNS):</b> funnel, website, email-এর জন্য client-এর domain জোড়া দেওয়া।</li>
+<li><b>Reputation management:</b> review চাওয়া আর উত্তর দেওয়া (Day 3-এ শুধু উল্লেখ ছিল)।</li>
+<li><b>SaaS mode ও white label:</b> GHL-কে নিজের brand-এর software হিসেবে বিক্রি (Day 21-এ শুধু উল্লেখ)।</li>
+</ul>
+</div>
+</section>
+
+<footer class="band">
+<div class="wrap read">
+<p class="small mute">Video-র Bangla transcript থেকে বানানো। সময়গুলো video-র mm:ss। কিছু দাম আর platform-এর তথ্য instructor-এর নিজের অভিজ্ঞতা থেকে বলা। GHL নিয়মিত বদলায়, তাই menu-র নাম একটু আলাদা হতে পারে।</p>
+</div>
+</footer>
+
+<script>
+{
+  const KEY = 'ghl1-done';
+  let done = {};
+  try { done = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { done = {}; }
+  const boxes = [...document.querySelectorAll('.done input')];
+  const stations = [...document.querySelectorAll('.st')];
+  const prog = document.getElementById('prog');
+  const bar = document.getElementById('bar');
+  const paint = () => {
+    boxes.forEach(b => { b.checked = !!done[b.id]; });
+    stations.forEach(s => s.classList.toggle('on', !!done['done-' + s.dataset.d]));
+    const n = boxes.filter(b => b.checked).length;
+    prog.textContent = n + '/21';
+    bar.style.width = (n / 21 * 100) + '%';
+  };
+  boxes.forEach(b => b.addEventListener('change', () => {
+    done[b.id] = b.checked;
+    try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
+    paint();
+  }));
+  paint();
+}
+</script>
+</body>
+</html>
